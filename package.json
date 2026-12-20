@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-assistant",
+  "version": "1.0.0",
+  "description": "WhatsApp group assistant",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
